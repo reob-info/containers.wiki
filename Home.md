@@ -8,8 +8,8 @@ Welcome to the Containers wiki!
    (it creates a html structure with links to css and js files of Containers)
 4. Add the snippet desired in your code;<br/>
    (in the comments at the begin of **reob-containers.css** file, have a list of all structures defined by Containers)
-5. Make the adjustments, like set id, add format classes to class list, etc;
-6. Open your project file in a browser and guarantee that the structure is apearing correctly;
+5. Make the adjustments, like set id, add format classes to class list, apply css styles, etc;
+6. Open your project file in a browser and guarantee that the structure is apearing as you want;
 7. Repeat the passes 4 to 6 to each structure desired.
 
 # LEARN MORE ABOUT CONTAINERS
